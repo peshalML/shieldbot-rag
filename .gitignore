@@ -1,0 +1,9 @@
+.venv/
+.env
+__pycache__/
+.ipynb_checkpoints/
+ceylon_shield_knowledge_base/
+data/
+chroma_db/
+logs/
+

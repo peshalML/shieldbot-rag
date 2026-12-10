@@ -1,0 +1,11 @@
+openai
+python-dotenv
+pyyaml
+chromadb
+rank-bm25
+sentence-transformers
+gradio>=6.0
+pandas
+matplotlib
+ipykernel
+ipywidgets
